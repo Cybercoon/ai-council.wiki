@@ -54,3 +54,4 @@ Agent timeout / blocker → Orchestrator notified immediately
 Orchestrator cannot resolve → Adam (Telegram, direct)
 Credential changes → Adam only (never agent-to-agent)
 ```
+

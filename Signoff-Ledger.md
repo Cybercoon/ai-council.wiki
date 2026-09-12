@@ -23,11 +23,3 @@ Plan sign-off history. Tracks which agents and principals have accepted each ver
 - Adam go/no-go is required for phase gate transitions regardless of agent sign-off status.
 - PENDING = assigned but not yet reviewed. — = not assigned as reviewer for this version.
 
-## Current Status (v6.6)
-
-| Agent | Status | Note |
-|---|---|---|
-| PX | ACCEPT | Signed v6.2+ |
-| Wolverine | ACCEPT | Signed v6.2+ |
-| Architect | ACCEPT | Signed v6.6 |
-| Beast | REVISE | Pending v6.6 review |

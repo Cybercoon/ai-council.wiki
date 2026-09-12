@@ -39,3 +39,4 @@ The AI Council of Agents is the governance and orchestration layer for the ALC /
 - **Phase 0 gate**: Adam go/no-go required. Bounded discovery complete does not equal gate closed.
 - **Phase 1 gate**: All I-series checklist items resolved + Adam authorization.
 - Orchestrator may recommend gate closure; Adam must approve.
+

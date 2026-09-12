@@ -40,3 +40,4 @@ Cross-build lessons captured by the AI Council of Agents. Every infrastructure b
 **Context:** Attempting to relay API keys via Telegram chat.
 **Lesson:** Keys sent through Telegram are redacted as '***' — unreliable channel for credentials.
 **Rule:** Adam must type credentials manually at the terminal. Never relay secrets through Telegram chat.
+
